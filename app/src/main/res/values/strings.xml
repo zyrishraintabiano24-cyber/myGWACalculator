@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">YCompass</string>
+    <string name="txtPrelim">Prelim</string>
+    <string name="txtMidterm">Midterm</string>
+    <string name="txtPreFinal">PreFinal</string>
+    <string name="txtFinal">Final</string>
+    <string name="tvGWA">General Weighted Average</string>
+    <string name="btnCompute">Compute</string>
+    <string name="btnClear">Clear</string>
+
+</resources>
